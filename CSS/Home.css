@@ -1,0 +1,113 @@
+*{
+  text-decoration: none;
+  list-style-type: none;
+}
+
+body
+{
+  margin: 0;
+  padding: 0;
+}
+
+
+.bar p{
+  color:rgb(118, 232, 175);
+  
+  
+}
+.bar ul{
+  display: flex;
+  gap: 75px;
+  justify-content: center;
+  font-size: 17px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.bar ul li a{
+  color: bisque;
+  margin-bottom: 20px;
+  transition: 0.25s;
+}
+
+.bar ul li a:hover{
+  color: rgb(10, 164, 105);
+}
+
+.bar .Logo{
+  font-size: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-right: 40px;
+ 
+
+}
+
+.bar{
+  background-color: rgb(65, 89, 89);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.wallpapers li{
+  display: inline-block;
+  margin-left: 70px;
+  margin-top: 35px;  
+}
+
+.wallpapers img{
+  border-radius: 20px;
+  filter: brightness(75%);
+   transition: filter 0.25s
+}
+
+.wallpapers img:hover{
+  filter: brightness(100%);
+}
+
+
+
+
+footer{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: 72px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 20px;
+}
+
+.search-bar i {
+  color:green;
+  margin-right: 5px;
+}
+
+.search-bar button{
+   
+   border-radius: 25px;
+   outline: none;
+   border: none;
+   cursor: pointer;
+   background-color: rgb(30, 163, 119);
+   padding: 7px;
+   transition: 0.25s;
+}
+
+.search-bar button:hover{
+  background-color: rgb(202, 230, 189);
+}
